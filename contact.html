@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Mark Ian Palma</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="ticker">
+    <div class="ticker-track">
+      <span>PT101 · CLOUD DEPLOYMENT PROJECT</span><span class="sep">●</span>
+      <span>DEPLOYED WITH GITHUB PAGES</span><span class="sep">●</span>
+      <span>MARVELOUS COLLEGE OF TECHNOLOGY</span><span class="sep">●</span>
+      <span>PT101 · CLOUD DEPLOYMENT PROJECT</span><span class="sep">●</span>
+      <span>DEPLOYED WITH GITHUB PAGES</span><span class="sep">●</span>
+      <span>MARVELOUS COLLEGE OF TECHNOLOGY</span><span class="sep">●</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="wordmark">Mark's Website</div>
+    <nav class="site-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="contact.html" class="nav-cta active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="contact-wrap reveal">
+    <div class="contact-info">
+      <h2>Reach me</h2>
+      <div class="pill-facts">
+        <span class="pill">Email <span class="muted">markianpalmabusiness@gmail.com</span></span>
+        <span class="pill">Phone <span class="muted">0948-672-0135</span></span>
+        <span class="pill">Location <span class="muted">Surallah, South Cotabato</span></span>
+      </div>
+    </div>
+
+    <form class="contact-form" action="https://formspree.io/f/mkopkrkk" method="POST">
+      <div class="field">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your full name" required />
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required />
+      </div>
+      <div class="field">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+      </div>
+      <button type="submit" class="btn-pill">Send Message <span class="arrow">→</span></button>
+    </form>
+  </section>
+
+  <footer class="site-footer">
+    © 2026 Mark Ian Palma — built for PT101, Cloud Deployment Project
+  </footer>
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>
